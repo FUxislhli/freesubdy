@@ -4,27 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇯 TJ 01 - xiaohe
-  server: credit.last-man-app.tokenized.name
-  port: 31506
+- name: 🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe
+  server: 104.165.205.42
+  port: 8443
   udp: true
   type: hysteria2
-  password: 3ixaw517cxml1y9v
-  sni: credit.last-man-app.tokenized.name
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: dk2hvmwv6shbvzji
+  password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
+  sni: speedtestmark.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇯 TJ 01 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇯 TJ 01 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe
 rules:
 - MATCH,PROXIES
